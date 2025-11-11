@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100"
+     width="20"
+     height="20"
+     style="border:1px dashed black">
+  <circle cx="50"
+          cy="50"
+          r="40"
+          stroke="#ffffff"
+          stroke-width="1"
+          stroke-dasharray="0"
+          stroke-dashoffset="inherit"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          fill="transparent" />
+  <circle cx="50"
+          cy="50"
+          r="40"
+          stroke="royalblue"
+          stroke-width="1"
+          stroke-dasharray="360"
+          stroke-dashoffset="inherit"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          fill="transparent" />
+
+  <animate attributeType="XML"
+           attributeName="stroke-dashoffset"
+           from="0"
+           to="360"
+           values="0;360"
+           dur="10s"
+           accelerate="0.5"
+           repeatCount="indefinite"
+           fill="royalblue" />
+</svg>
